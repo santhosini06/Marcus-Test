@@ -1,0 +1,10 @@
+apiVersion: solution.sap/v1
+kind: Solution
+
+metadata:
+  name: hello-world-a105b
+  version: 1.0.0
+  description: A Hello World CAP application with a React UI that greets the user.
+
+assets:
+  - ref: ./assets/hello-world/asset.yaml

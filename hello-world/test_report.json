@@ -1,0 +1,27 @@
+{
+  "summary": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "score": 100,
+    "coverage": 100
+  },
+  "sections": [
+    {
+      "name": "CAP Tests",
+      "marker": "cap_tests",
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "score": 100,
+      "tests": [
+        {
+          "name": "HelloService > greet() returns a greeting string",
+          "outcome": "passed",
+          "duration": 0.0776
+        }
+      ]
+    }
+  ]
+}

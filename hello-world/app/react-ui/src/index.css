@@ -1,0 +1,69 @@
+:root {
+  --text: #111;
+  --text-muted: #777;
+  --bg: #f4f5f7;
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  font-family: var(--sans);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #fff;
+    --text-muted: #a3a3a3;
+    --bg: #16171d;
+  }
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  color: var(--text);
+  background: var(--bg);
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  box-sizing: border-box;
+}
+
+.card-wrapper {
+  width: 100%;
+  max-width: 480px;
+}
+
+.card-content {
+  padding: 2rem 1.5rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.greeting-box {
+  text-align: center;
+  padding: 1.5rem 0;
+}
+
+.greeting-text {
+  --sapTitleFontSize: 1.8rem;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  padding: 1.5rem 0;
+}
+
+.error-msg {
+  color: var(--sapNegativeColor, #b00);
+  text-align: center;
+  padding: 1rem 0;
+}
+
+.action-row {
+  display: flex;
+  justify-content: center;
+}
